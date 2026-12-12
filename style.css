@@ -148,15 +148,18 @@ header {
     margin-bottom: 15px;
 }
 
-.photo-placeholder {
-    height: 220px;
-    background-color: #222222;
-    border: 1px solid #444444;
+.my-photo {
+    width: 100%;
+    max-width: 280px;
+    margin: auto;
+}
+
+.my-photo img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
     border-radius: 8px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: #888888;
 }
 
 /* Проекты */
